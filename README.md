@@ -41,3 +41,5 @@ REG NO.: 212224250018
 **5. Result**
 
 Thus, the knuckle joint was successfully assembled and dismantled, and its construction and working principle were studied.
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/2708d27f-3648-4c6f-8d22-d0f610eb18fb" />
+
